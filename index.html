@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santa Rita – Profissionais de Confiança</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== LOADING ========== -->
+  <div id="loading-screen" class="loading-screen" aria-hidden="true">
+    <div class="loading-inner">
+      <div class="loading-logo">Santa Rita</div>
+      <div class="loading-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Santa Rita – página inicial">
+        <span class="logo__icon">✦</span>
+        <span class="logo__text">Santa Rita</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#profissionais" class="nav__link">Profissionais</a></li>
+          <li><a href="#como-funciona" class="nav__link">Como funciona</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA -->
+      <a href="#profissionais" class="btn btn--primary header__cta">Encontrar Profissional</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-menu__list">
+        <li><a href="#inicio" class="mobile-menu__link">Início</a></li>
+        <li><a href="#servicos" class="mobile-menu__link">Serviços</a></li>
+        <li><a href="#profissionais" class="mobile-menu__link">Profissionais</a></li>
+        <li><a href="#como-funciona" class="mobile-menu__link">Como funciona</a></li>
+        <li><a href="#contato" class="mobile-menu__link">Contato</a></li>
+        <li><a href="#profissionais" class="btn btn--primary">Encontrar Profissional</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__bg-blob" aria-hidden="true"></div>
+      <div class="container hero__inner">
+
+        <!-- Text side -->
+        <div class="hero__content reveal">
+          <span class="hero__badge">✦ Plataforma 100% feminina</span>
+          <h1 class="hero__title" id="hero-title">
+            Profissionais de confiança para cuidar da sua casa
+          </h1>
+          <p class="hero__subtitle">
+            Encontre mulheres especialistas em manutenção, reformas e serviços residenciais. Segurança, qualidade e atendimento humanizado.
+          </p>
+
+          <!-- Search bar -->
+          <div class="hero__search">
+            <input
+              type="search"
+              id="search-input"
+              class="hero__search-input"
+              placeholder="Busque por serviço ou profissão…"
+              aria-label="Buscar serviço ou profissão"
+            />
+            <button class="btn btn--primary hero__search-btn" id="search-btn" aria-label="Buscar">
+              Buscar
+            </button>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+            <a href="#" class="btn btn--ghost">Quero trabalhar</a>
+          </div>
+
+          <!-- Trust bar -->
+          <div class="hero__trust">
+            <div class="trust-item">
+              <strong>800+</strong>
+              <span>Profissionais</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>4.9★</strong>
+              <span>Avaliação média</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong>15 mil</strong>
+              <span>Clientes atendidos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual side -->
+        <div class="hero__visual reveal reveal--right" aria-hidden="true">
+          <div class="hero__card-float hero__card-float--1">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" width="40" height="40" />
+            <div>
+              <strong>Camila F.</strong>
+              <span>⚡ Eletricista</span>
+            </div>
+          </div>
+          <div class="hero__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&q=80"
+              alt="Profissional realizando serviço residencial"
+              class="hero__img"
+              width="560"
+              height="620"
+              loading="eager"
+            />
+            <div class="hero__img-ring" aria-hidden="true"></div>
+          </div>
+          <div class="hero__card-float hero__card-float--2">
+            <span class="float-emoji">✅</span>
+            <div>
+              <strong>Serviço concluído</strong>
+              <span>há 2 minutos</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CATEGORIAS ========== -->
+    <section class="section" id="servicos" aria-labelledby="cat-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__label">O que você precisa?</p>
+          <h2 class="section__title" id="cat-title">Escolha uma categoria</h2>
+          <p class="section__subtitle">Profissionais qualificadas em diversas áreas residenciais.</p>
+        </div>
+
+        <!-- Filter buttons (populated by JS) -->
+        <div class="filter-bar reveal" id="filter-bar" role="group" aria-label="Filtro por categoria">
+          <button class="filter-btn filter-btn--active" data-filter="todas">Todas</button>
+        </div>
+
+        <!-- Category cards (populated by JS) -->
+        <div class="grid grid--4" id="categorias-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ========== PROFISSIONAIS ========== -->
+    <section class="section section--alt" id="profissionais" aria-labelledby="prof-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__label">Conheça quem cuida</p>
+          <h2 class="section__title" id="prof-title">Profissionais em destaque</h2>
+          <p class="section__subtitle">Avaliadas e verificadas pela Santa Rita.</p>
+        </div>
+
+        <!-- Professionals grid (populated by JS) -->
+        <div class="grid grid--4" id="profissionais-grid" aria-live="polite"></div>
+
+        <!-- Empty state -->
+        <div class="empty-state hidden" id="empty-state">
+          <p class="empty-state__icon">🔍</p>
+          <p class="empty-state__text">Nenhuma profissional encontrada para sua busca.</p>
+          <button class="btn btn--outline" id="clear-search">Limpar busca</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMO FUNCIONA ========== -->
+    <section class="section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__label">Simples assim</p>
+          <h2 class="section__title" id="how-title">Como funciona</h2>
+          <p class="section__subtitle">Em três passos você agenda um serviço com segurança.</p>
+        </div>
+
+        <div class="steps reveal">
+          <div class="step">
+            <div class="step__num" aria-hidden="true">01</div>
+            <div class="step__icon" aria-hidden="true">🔍</div>
+            <h3 class="step__title">Escolha o serviço</h3>
+            <p class="step__desc">Navegue pelas categorias e encontre exatamente o que você precisa para sua casa.</p>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step__num" aria-hidden="true">02</div>
+            <div class="step__icon" aria-hidden="true">👩‍🔧</div>
+            <h3 class="step__title">Encontre a profissional</h3>
+            <p class="step__desc">Veja perfis, avaliações e portfólio. Todas as profissionais são verificadas pela Santa Rita.</p>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step__num" aria-hidden="true">03</div>
+            <div class="step__icon" aria-hidden="true">📅</div>
+            <h3 class="step__title">Agende com segurança</h3>
+            <p class="step__desc">Marque o horário direto pela plataforma e receba a profissional em casa com total confiança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DEPOIMENTOS ========== -->
+    <section class="section section--alt" id="depoimentos" aria-labelledby="dep-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="section__label">Quem usa, aprova</p>
+          <h2 class="section__title" id="dep-title">O que dizem nossas clientes</h2>
+        </div>
+
+        <!-- Testimonials (populated by JS) -->
+        <div class="testimonials-grid reveal" id="depoimentos-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner reveal" aria-labelledby="cta-title">
+      <div class="container cta-banner__inner">
+        <div>
+          <h2 class="cta-banner__title" id="cta-title">Você é profissional e quer crescer?</h2>
+          <p class="cta-banner__subtitle">Junte-se às centenas de mulheres que já transformaram sua carreira com a Santa Rita.</p>
+        </div>
+        <a href="#" class="btn btn--light">Quero me cadastrar →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contato">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo" aria-label="Santa Rita">
+          <span class="logo__icon">✦</span>
+          <span class="logo__text logo__text--light">Santa Rita</span>
+        </a>
+        <p class="footer__tagline">Cuidado, confiança e profissionalismo em cada serviço.</p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h3 class="footer__heading">Plataforma</h3>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#profissionais">Profissionais</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#">Seja uma profissional</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h3 class="footer__heading">Suporte</h3>
+        <ul>
+          <li><a href="#">Central de ajuda</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Privacidade</a></li>
+          <li><a href="#">Segurança</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h3 class="footer__heading">Contato</h3>
+        <p>📧 ola@santarita.com.br</p>
+        <p>📞 (11) 99999-0000</p>
+        <p>📍 São Paulo, SP – Brasil</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2025 Santa Rita. Todos os direitos reservados. Feito com ♀ e muito cuidado.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de perfil (dinâmico) -->
+  <div class="modal-overlay" id="modal-overlay" aria-modal="true" role="dialog" aria-labelledby="modal-name" tabindex="-1">
+    <div class="modal" id="modal">
+      <button class="modal__close" id="modal-close" aria-label="Fechar perfil">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

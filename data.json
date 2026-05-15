@@ -1,0 +1,168 @@
+{
+  "profissionais": [
+    {
+      "id": 1,
+      "nome": "Camila Ferreira",
+      "profissao": "Eletricista",
+      "cidade": "São Paulo, SP",
+      "avaliacao": 4.9,
+      "imagem": "https://randomuser.me/api/portraits/women/44.jpg",
+      "descricao": "Especialista em instalações elétricas residenciais com 8 anos de experiência. Atendo com segurança e agilidade.",
+      "servicos": ["Instalação elétrica", "Troca de disjuntores", "Tomadas e interruptores", "Laudos elétricos"],
+      "experiencia": "8 anos"
+    },
+    {
+      "id": 2,
+      "nome": "Fernanda Lima",
+      "profissao": "Encanadora",
+      "cidade": "Campinas, SP",
+      "avaliacao": 4.8,
+      "imagem": "https://randomuser.me/api/portraits/women/68.jpg",
+      "descricao": "Encanadora hidráulica com foco em reformas e reparos residenciais. Serviço rápido e sem bagunça.",
+      "servicos": ["Desentupimento", "Troca de torneiras", "Instalação de chuveiros", "Conserto de vazamentos"],
+      "experiencia": "6 anos"
+    },
+    {
+      "id": 3,
+      "nome": "Juliana Nascimento",
+      "profissao": "Marceneira",
+      "cidade": "Santos, SP",
+      "avaliacao": 5.0,
+      "imagem": "https://randomuser.me/api/portraits/women/26.jpg",
+      "descricao": "Crio e reformo móveis sob medida com acabamento impecável. Apaixonada por transformar espaços.",
+      "servicos": ["Móveis sob medida", "Restauração de móveis", "Armários planejados", "Bancadas"],
+      "experiencia": "10 anos"
+    },
+    {
+      "id": 4,
+      "nome": "Beatriz Andrade",
+      "profissao": "Pintora",
+      "cidade": "Rio de Janeiro, RJ",
+      "avaliacao": 4.7,
+      "imagem": "https://randomuser.me/api/portraits/women/55.jpg",
+      "descricao": "Pintora profissional especializada em ambientes internos e externos. Técnica apurada e preço justo.",
+      "servicos": ["Pintura interna", "Pintura externa", "Textura e grafiato", "Impermeabilização"],
+      "experiencia": "7 anos"
+    },
+    {
+      "id": 5,
+      "nome": "Rafaela Costa",
+      "profissao": "Limpeza Especializada",
+      "cidade": "Belo Horizonte, MG",
+      "avaliacao": 4.9,
+      "imagem": "https://randomuser.me/api/portraits/women/33.jpg",
+      "descricao": "Limpeza pós-obra, limpeza pesada e organização de ambientes. Equipe treinada e produtos de qualidade.",
+      "servicos": ["Limpeza pós-obra", "Limpeza pesada", "Higienização de sofá", "Organização de espaços"],
+      "experiencia": "5 anos"
+    },
+    {
+      "id": 6,
+      "nome": "Tatiana Rocha",
+      "profissao": "Montadora de Móveis",
+      "cidade": "Curitiba, PR",
+      "avaliacao": 4.8,
+      "imagem": "https://randomuser.me/api/portraits/women/17.jpg",
+      "descricao": "Montagem de móveis de todos os fabricantes com cuidado e precisão. Agenda flexível e atendimento pontual.",
+      "servicos": ["Montagem de kits", "Desmontagem e remontagem", "Nivelamento", "Fixação na parede"],
+      "experiencia": "4 anos"
+    },
+    {
+      "id": 7,
+      "nome": "Mariana Oliveira",
+      "profissao": "Jardineira",
+      "cidade": "Florianópolis, SC",
+      "avaliacao": 4.6,
+      "imagem": "https://randomuser.me/api/portraits/women/72.jpg",
+      "descricao": "Paisagismo, jardinagem e manutenção de áreas verdes. Deixo seu jardim sempre bonito e saudável.",
+      "servicos": ["Paisagismo", "Poda e corte", "Plantio", "Irrigação"],
+      "experiencia": "9 anos"
+    },
+    {
+      "id": 8,
+      "nome": "Patricia Souza",
+      "profissao": "Reparos Gerais",
+      "cidade": "Brasília, DF",
+      "avaliacao": 4.7,
+      "imagem": "https://randomuser.me/api/portraits/women/41.jpg",
+      "descricao": "Handywoman experiente para pequenos reparos do dia a dia. Resolvo qualquer problema com rapidez.",
+      "servicos": ["Instalação de prateleiras", "Troca de dobradiças", "Pequenas obras", "Consertos gerais"],
+      "experiencia": "6 anos"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Marcenaria",
+      "icone": "🪵",
+      "descricao": "Móveis sob medida, restauração e carpintaria fina"
+    },
+    {
+      "id": 2,
+      "nome": "Eletricista",
+      "icone": "⚡",
+      "descricao": "Instalações, reparos e laudos elétricos residenciais"
+    },
+    {
+      "id": 3,
+      "nome": "Encanadora",
+      "icone": "🔧",
+      "descricao": "Hidráulica, desentupimento e instalações de água"
+    },
+    {
+      "id": 4,
+      "nome": "Pintura",
+      "icone": "🖌️",
+      "descricao": "Pintura interna, externa, textura e acabamentos"
+    },
+    {
+      "id": 5,
+      "nome": "Limpeza",
+      "icone": "✨",
+      "descricao": "Limpeza pesada, pós-obra e higienização"
+    },
+    {
+      "id": 6,
+      "nome": "Montagem de Móveis",
+      "icone": "🛋️",
+      "descricao": "Montagem de todos os fabricantes com precisão"
+    },
+    {
+      "id": 7,
+      "nome": "Pequenos Reparos",
+      "icone": "🔨",
+      "descricao": "Handywoman para resolver problemas do cotidiano"
+    },
+    {
+      "id": 8,
+      "nome": "Jardinagem",
+      "icone": "🌿",
+      "descricao": "Paisagismo, poda, plantio e cuidado de jardins"
+    }
+  ],
+  "depoimentos": [
+    {
+      "id": 1,
+      "nome": "Luana Mendes",
+      "cidade": "São Paulo, SP",
+      "avaliacao": 5,
+      "foto": "https://randomuser.me/api/portraits/women/12.jpg",
+      "texto": "Contratei a Camila para trocar toda a fiação da minha casa e fiquei impressionada com o profissionalismo. Serviço impecável, limpo e com preço justo. Me senti segura do início ao fim. Santa Rita é incrível!"
+    },
+    {
+      "id": 2,
+      "nome": "Carla Batista",
+      "cidade": "Campinas, SP",
+      "avaliacao": 5,
+      "foto": "https://randomuser.me/api/portraits/women/28.jpg",
+      "texto": "A Juliana fez os armários do meu apartamento novo e superou todas as expectativas. Além de talentosa, é super atenciosa e pontual. Já indiquei para todas as minhas amigas!"
+    },
+    {
+      "id": 3,
+      "nome": "Renata Fonseca",
+      "cidade": "Rio de Janeiro, RJ",
+      "avaliacao": 5,
+      "foto": "https://randomuser.me/api/portraits/women/62.jpg",
+      "texto": "Finalmente uma plataforma pensada para nós! Me senti confortável em receber a profissional em casa. A Fernanda resolveu o vazamento que outros encanadores não conseguiram. Nota 10!"
+    }
+  ]
+}
